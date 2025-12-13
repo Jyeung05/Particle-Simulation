@@ -1,0 +1,4 @@
+C:/dev/opengl projects/physics sim/build/CMakeFiles/glad.dir
+C:/dev/opengl projects/physics sim/build/CMakeFiles/physics_sim.dir
+C:/dev/opengl projects/physics sim/build/CMakeFiles/edit_cache.dir
+C:/dev/opengl projects/physics sim/build/CMakeFiles/rebuild_cache.dir

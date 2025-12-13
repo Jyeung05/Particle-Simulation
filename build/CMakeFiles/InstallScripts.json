@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/dev/opengl projects/physics sim/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

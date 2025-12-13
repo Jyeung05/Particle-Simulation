@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/dev/opengl projects/physics sim/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe  @CMakeFiles/glad.dir/includes_C.rsp -g -std=gnu11 -o CMakeFiles\\glad.dir\\third_party\\glad\\src\\glad.c.obj -c \"C:\\dev\\opengl projects\\physics sim\\third_party\\glad\\src\\glad.c\"",
+  "file": "C:/dev/opengl projects/physics sim/third_party/glad/src/glad.c",
+  "output": "CMakeFiles/glad.dir/third_party/glad/src/glad.c.obj"
+},
+{
+  "directory": "C:/dev/opengl projects/physics sim/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DGLFW_DLL @CMakeFiles/physics_sim.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\physics_sim.dir\\src\\main.cpp.obj -c \"C:\\dev\\opengl projects\\physics sim\\src\\main.cpp\"",
+  "file": "C:/dev/opengl projects/physics sim/src/main.cpp",
+  "output": "CMakeFiles/physics_sim.dir/src/main.cpp.obj"
+}
+]
